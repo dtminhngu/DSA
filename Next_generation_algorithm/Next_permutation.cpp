@@ -10,7 +10,7 @@ void Init () {
     OK = true;
 }
 
-void Res () {
+void Res () {    
     for (int i=0; i<n; i++) cout << x[i];
     cout << " ";
 }
